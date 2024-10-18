@@ -89,7 +89,7 @@ Ja, diese Optionen jetzt konfigurieren
 Weiter
 Router: 192.168.0.1 – Hinzufügen
 
-![image](https://github.com/user-attachments/assets/b0af5a3d-41df-438f-b5c3-cca014fb15a6)
+
 
 DNS: Kontrollieren, ob die IP 192.168.0.1 eingetragen ist.
 Wenn nicht, händisch ergänzen, weiter
@@ -110,11 +110,15 @@ Datum/Uhrzeit
 Interne NW-Karte auf DHCP/Automatisch beziehen
 Computernamen ändern + Domäne beitreten:
 
-![image](https://github.com/user-attachments/assets/d06b59b4-9358-4820-98d5-6325483093e8)
+![image](https://github.com/user-attachments/assets/b0af5a3d-41df-438f-b5c3-cca014fb15a6)
+
+
 
 
 Logindaten = Administrator+Passwort vom Domaincontroller Server
 Wenn alles funktioniert hat, poppt nach kurzer Zeit dieses Fenster auf:
+
+![image](https://github.com/user-attachments/assets/d06b59b4-9358-4820-98d5-6325483093e8)
 
 
 
