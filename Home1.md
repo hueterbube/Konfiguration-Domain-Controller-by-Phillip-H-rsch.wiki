@@ -19,12 +19,14 @@ Einstellungen am OS:
 Nach dem Neustart im Server Manager:
 Verwalten – Rollen und Features hinzufügen
 ![image](https://github.com/user-attachments/assets/bf5dd02d-6f48-47b0-b4ea-df568d2b1b61)
+
 Weiter
 Installationstyp - Rollenbasierte oder featurebasierte Installation
 Serverauswahl – Eigenen Server auswählen
 Serverrollen – Active Directory-Domänendienste + DHCP
 
 ![image](https://github.com/user-attachments/assets/6a31d1b0-ea28-4cc4-953f-2b8221261645)
+
 Beim Fenster das aufpoppt auf „Features hinzufügen“ klicken
 Weiter
 Features auswählen überspringen (Da sich die nötigen Features durch den vorherigen Klick installieren)
@@ -39,10 +41,12 @@ Dort auf „Server zu einem Domänencontroller heraufstufen“
 Beim Bereitstellungsvorgang:
 ![image](https://github.com/user-attachments/assets/a3d21564-37e3-4e3f-9c47-b3775f4fb939)
 
+
 Name der Stammdomäne für unsere Testszenarien sind wie folgt: NACHNAHME.local
 Weiter
 Hier das DSRM Kennwort vergeben (z.B. Pa$$wort)
 ![image](https://github.com/user-attachments/assets/0b34acf5-9959-4dfa-8e72-5a729b966474)
+
 
 Weiter
 DNS-Optionen – Weiter
@@ -99,9 +103,11 @@ Interne NW-Karte auf DHCP/Automatisch beziehen
 Computernamen ändern + Domäne beitreten:
 ![image](https://github.com/user-attachments/assets/d06b59b4-9358-4820-98d5-6325483093e8)
 
+
 Logindaten = Administrator+Passwort vom Domaincontroller Server
 Wenn alles funktioniert hat, poppt nach kurzer Zeit dieses Fenster auf:
 ![image](https://github.com/user-attachments/assets/d73adeca-45c8-40fb-804d-0590d89c34de)
+
 
 Nach dieser Meldung die VM neustarten
 Beim Loginbildschirm wieder mit den Anmeldedaten vom Domaincontroller Server anmelden
