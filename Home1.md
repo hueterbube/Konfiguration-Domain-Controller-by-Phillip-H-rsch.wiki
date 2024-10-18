@@ -116,7 +116,7 @@ Computernamen ändern + Domäne beitreten:
 Logindaten = Administrator+Passwort vom Domaincontroller Server
 Wenn alles funktioniert hat, poppt nach kurzer Zeit dieses Fenster auf:
 
-![image](https://github.com/user-attachments/assets/d73adeca-45c8-40fb-804d-0590d89c34de)
+
 
 
 Nach dieser Meldung die VM neustarten
