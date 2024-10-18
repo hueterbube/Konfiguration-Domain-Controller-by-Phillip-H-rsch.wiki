@@ -103,7 +103,6 @@ Logindaten = Administrator+Passwort vom Domaincontroller Server
 Wenn alles funktioniert hat, poppt nach kurzer Zeit dieses Fenster auf:
 ![image](https://github.com/user-attachments/assets/d73adeca-45c8-40fb-804d-0590d89c34de)
 
-![Uploading image.png…]()
 Nach dieser Meldung die VM neustarten
 Beim Loginbildschirm wieder mit den Anmeldedaten vom Domaincontroller Server anmelden
 Nun ist der Client Mitglied der Domäne
