@@ -89,6 +89,7 @@ WINS-Server – weiter
 Bereich aktivieren – weiter
 Fertig stellen
 ADDC + DHCP sind nun fertig konfiguriert
+
 Client in die Domäne einbinden:
 Neue Virtuelle Maschine erstellen:
     • 2GB RAM
