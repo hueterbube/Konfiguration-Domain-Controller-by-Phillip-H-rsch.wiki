@@ -1,13 +1,4 @@
-Installation Active Directory Domaincontroller + DHCP
-Virtuelle Maschine erstellen:
-    • 4GB RAM
-    • 2 CPU Kerne
-    • 20 GB Festplatte
-    • Gen 2. (Hyper-V)
-    • Installations ISO: Windows Server 2016/2019
-    • (Hyper-V) Netzwerkkarte: 1x Externer und 1x Interner Switch
-    • (VMWare) Netzwerkkarte: 1x Bridged 1xVMCustom
-Bei der Installation Serverversion mit Desktopdarstellung wählen
+
 
 Einstellungen am OS:
     • Datum/Uhrzeit kontrollieren
