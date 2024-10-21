@@ -5,6 +5,4 @@ Word-Vorlagen: https://create.microsoft.com/de-de/word-vorlagen
 
 Windows 11 ohne Internet: Umschalt + F10: oobe\bypassnro
 
-Aktivieren KMS Server: slmgr /skms kms.example.com
-                       
-slmgr /ato
+Aktivieren KMS Server: slmgr /skms kms.example.com              slmgr /ato
