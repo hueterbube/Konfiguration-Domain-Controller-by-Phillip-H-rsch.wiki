@@ -10,3 +10,5 @@ Aktivieren KMS Server: slmgr /skms kms.example.com,,,,,,,,,,,,,,    slmgr /ato
 FTP Server: https://www.foscam.com/faqs/view.html?id=140
 
 ssh Ubuntu: https://www.xda-developers.com/how-to-enable-ssh-on-ubuntu/
+
+ftp Ubuntu: https://phoenixnap.com/kb/install-ftp-server-on-ubuntu-vsftpd
