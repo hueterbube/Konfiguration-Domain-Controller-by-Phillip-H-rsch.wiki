@@ -38,7 +38,7 @@ Ensure the line that starts with DirectoryIndex is:
 Restart Apache to apply the changes:
 
 
-<sudo systemctl restart apache2)
+>sudo systemctl restart apache2)
 
 
 4. Create a PHP Website
@@ -55,7 +55,7 @@ Add the following PHP code to the file:
 
 <?php
     echo "Hello, World! This is a PHP site.";
-?>
+?
 
 
 5. Test the PHP Site
