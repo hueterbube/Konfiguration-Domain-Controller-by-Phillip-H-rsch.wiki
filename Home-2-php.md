@@ -27,21 +27,18 @@ By default, Apache may not load PHP files first. Configure Apache to prioritize 
 
 Edit the Apache configuration file:
 
-bash
-Code kopieren
-sudo nano /etc/apache2/mods-enabled/dir.conf
-Ensure the line that starts with DirectoryIndex is:
 
-bash
-Code kopieren
-DirectoryIndex index.php index.html index.cgi index.pl index.xhtml index.htm
+>sudo nano /etc/apache2/mods-enabled/dir.conf
+>Ensure the line that starts with DirectoryIndex is:
+
+
+>DirectoryIndex index.php index.html index.cgi index.pl index.xhtml index.htm
 Save and exit the file (press CTRL + X, then Y, and Enter).
 
 Restart Apache to apply the changes:
 
-bash
-Code kopieren
-sudo systemctl restart apache2)
+
+<sudo systemctl restart apache2)
 
 
 4. Create a PHP Website
@@ -63,7 +60,7 @@ Add the following PHP code to the file:
 
 5. Test the PHP Site
 
-http://your_server_ip
+>http://your_server_ip
 
 6. Configure Firewall (Optional)
 If you have a firewall enabled, allow HTTP and HTTPS traffic:
