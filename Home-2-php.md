@@ -26,6 +26,7 @@ Verify PHP installation:
 By default, Apache may not load PHP files first. Configure Apache to prioritize index.php:
 
 Edit the Apache configuration file:
+> Hello World.
 
 
 >sudo nano /etc/apache2/mods-enabled/dir.conf
