@@ -53,9 +53,8 @@ Create a index.php file:
 
 Add the following PHP code to the file:
 
-<?php
     echo "Hello, World! This is a PHP site.";
-?
+
 
 
 5. Test the PHP Site
