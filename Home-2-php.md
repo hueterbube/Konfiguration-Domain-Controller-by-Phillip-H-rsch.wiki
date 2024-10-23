@@ -26,15 +26,14 @@ Verify PHP installation:
 By default, Apache may not load PHP files first. Configure Apache to prioritize index.php:
 
 Edit the Apache configuration file:
-> Hello World.
 
 
 >sudo nano /etc/apache2/mods-enabled/dir.conf
->Ensure the line that starts with DirectoryIndex is:
+
+Ensure the line that starts with DirectoryIndex is:
 
 
 >DirectoryIndex index.php index.html index.cgi index.pl index.xhtml index.htm
-Save and exit the file (press CTRL + X, then Y, and Enter).
 
 Restart Apache to apply the changes:
 
