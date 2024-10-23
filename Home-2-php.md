@@ -2,8 +2,8 @@ To install Apache 2 and create a PHP site
 
 1. Install Apache 2
 
-sudo apt update
-sudo apt install apache2 -y
+>sudo apt update
+>sudo apt install apache2 -y
 
 Verify Apache is running:
 
